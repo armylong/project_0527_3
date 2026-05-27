@@ -1,0 +1,9 @@
+NOTICE
+
+This project is a locally generated software project for evaluation and development use.
+
+The source code, configuration, scripts, seed data, and tests belong to this project directory unless otherwise noted in individual files. Runtime artifacts, dependency directories, caches, local databases, and build outputs are not part of the source distribution.
+
+Third-party dependencies are declared in the project package or dependency manifest files, such as package.json, requirements.txt, pyproject.toml, go.mod, pom.xml, or similar files when present. Those dependencies remain subject to their own licenses.
+
+License: MIT License. See LICENSE for details.
